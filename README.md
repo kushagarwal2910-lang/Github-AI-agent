@@ -65,23 +65,6 @@ Example tasks:
 - GitHub tooling
 - LLM-based reasoning and verification
 
-## Project structure
-
-A possible high-level structure of the project:
-
-```bash
-.
-├── agent/              # Agent logic and orchestration
-├── graph/              # LangGraph nodes, edges, routers
-├── tools/              # GitHub / MCP-integrated tools
-├── verifier/           # Output checking and retry logic
-├── app/                # Interface layer (CLI, bot, or service)
-├── configs/            # Model and runtime configuration
-└── README.md
-```
-
-> Update this section to match your actual repository structure before publishing.
-
 ## What makes it interesting
 
 This is not just a wrapper around an LLM API.
@@ -114,45 +97,18 @@ Planned or natural next extensions include:
 
 ## Setup
 
-### 1. Clone the repository
-
-```bash
-git clone https://github.com/kushagarwal2910-lang/Github-AI-agent.git
-cd Github-AI-agent
-```
-
-### 2. Create a virtual environment
-
-```bash
-python -m venv .venv
-source .venv/bin/activate
-```
-
-On Windows:
-
-```bash
-.venv\Scripts\activate
-```
-
-### 3. Install dependencies
-
-```bash
-pip install -r requirements.txt
-```
-
-### 4. Configure environment variables
+### Configure environment variables
 
 Create a `.env` file and add the required API keys and configuration values.
 
 Example:
 
 ```env
-OPENAI_API_KEY=your_key_here
+GROQ_API_KEY=your_key_here
+GEMINI_API_KEY=your_key_here
 GITHUB_TOKEN=your_github_token_here
-MCP_SERVER_URL=your_mcp_server_url
 ```
 
-> Replace this with the actual environment variables used in your project.
 
 ### 5. Run the project
 
@@ -160,16 +116,10 @@ MCP_SERVER_URL=your_mcp_server_url
 python main.py
 ```
 
-> Replace the run command with the actual entry point for your repo.
-
 ## Demo
 
-If you have a demo video, add it here prominently.
+- Demo video: [https://x.com/seemslikekush/status/2073474079202697217?s=20]
 
-Suggested format:
-
-- Demo video: [Add your Loom/Drive/YouTube link here]
-- Portfolio: [Add your portfolio link here]
 
 ## Who this is for
 
